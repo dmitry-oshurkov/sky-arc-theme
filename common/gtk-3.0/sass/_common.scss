@@ -3293,7 +3293,7 @@ stackswitcher button {
 //
 
 decoration {
-  border-radius: if($variant=='light' or $variant=='lighter', 4px 4px 0 0, 3px 3px 0 0);
+  border-radius: $_header_radius $_header_radius 0 0;
   border-width: 0px;
 
   $_wm_border: if($variant!='dark', transparentize(black, 0.9), transparentize(black, 0.45));
@@ -3349,7 +3349,7 @@ decoration {
   }*/
   .ssd &,
   .ssd &:backdrop {
-    border-radius: if($variant=='light' or $variant=='lighter', 4px 4px 0 0, 8px 8px 0 0);
+    border-radius: $_header_radius $_header_radius 0 0;
     box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1);
   }
   .ssd.maximized &,
@@ -3366,7 +3366,7 @@ decoration {
     box-shadow: 0 1px 3px 1px if($variant != 'dark', $_wm_border, transparentize($_wm_border, 0.3));
   }
   messagedialog.csd & {
-    border-radius: 3px;
+    border-radius: $_header_radius $_header_radius 3px 3px;
   }
   .solid-csd & {
     border: 1px solid $borders_color;
